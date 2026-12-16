@@ -1,7 +1,7 @@
 {
   "platform": "claude",
   "stage": "production",
-  "version": "0.7.7",
+  "version": "0.7.8",
   "commit": "b24d88f595e71bcc7176ece5b64fd5ca686320e2",
   "mcpUrl": "https://mcp.featpaper.com/mcp",
   "workflow": "direct-pdf-general-mcp",
@@ -9,7 +9,7 @@
   "sourceCommit": "f9ddd4a915f92a91932e214a6a4141c466d87333",
   "guideVersion": 2,
   "guideDigest": "26bdd40a7f2ab94b41fc6c126663e7a64c02875dc69c4f9cc59ee5226310eb05",
-  "bootstrapDigest": "21355dd7c6f6bebc65526ffb96718e843f577e63d832eca0e3bf3a8ffcc12f14",
+  "bootstrapDigest": "608a679918ea5d2f16a0884a65f438bcde2ae292c6d9c3122f714a5240fed7c1",
   "pdfPolicyDigest": "7494ee1fff965a5beb9d715bff1fcfdb3b14211005b043f53637570a19871d8b",
   "sourceTreeDigest": "79edc6aaf00afe8f5b951b2909139217d47130210eca741031deee1af6b22537"
 }
